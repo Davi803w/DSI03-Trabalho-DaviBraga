@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Conheça os detalhes dos veículos exclusivos da Veltrix Motors.">
+
+    <title>Detalhes do Veículo | Veltrix Motors</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/cars.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                VELTRIX<span>MOTORS</span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Abrir menu">
+                ☰
+            </button>
+
+            <nav class="nav-links">
+
+                <a href="index.html">Início</a>
+                <a href="carros.html">Veículos</a>
+                <a href="sobre.html">Sobre nós</a>
+                <a href="contato.html">Contato</a>
+
+            </nav>
+
+            <a href="carros.html" class="header-button">
+                Voltar ao catálogo
+            </a>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="page-banner vehicle-banner">
+
+            <div class="container">
+
+                <p class="section-subtitle">
+                    VELTRIX MOTORS
+                </p>
+
+                <h1>
+                    Detalhes do veículo
+                </h1>
+
+                <p>
+                    Conheça cada detalhe deste automóvel.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="vehicle-section section">
+
+            <div class="container">
+
+                <div id="vehicle-detail">
+
+                    <p>Carregando informações do veículo...</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="vehicle-video-section section">
+
+            <div class="container">
+
+                <p class="section-subtitle">
+                    EXPERIÊNCIA VISUAL
+                </p>
+
+                <h2>
+                    Vídeo do veículo
+                </h2>
+
+                <div id="vehicle-video">
+
+                    <p>
+                        Carregando vídeo...
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="reviews-section section">
+
+            <div class="container">
+
+                <p class="section-subtitle">
+                    EXPERIÊNCIAS E OPINIÕES
+                </p>
+
+                <h2>
+                    Avaliações dos veículos
+                </h2>
+
+                <div id="reviews-list" class="reviews-list">
+
+                    <p>
+                        Carregando avaliações...
+                    </p>
+
+                </div>
+
+                <div class="review-form-container">
+
+                    <h3>
+                        Compartilhe sua opinião
+                    </h3>
+
+                    <form id="review-form" class="review-form">
+
+                        <div class="filter-group">
+
+                            <label for="review-name">
+                                Seu nome
+                            </label>
+
+                            <input
+                                type="text"
+                                id="review-name"
+                                placeholder="Digite seu nome"
+                                maxlength="60"
+                                required
+                            >
+
+                        </div>
+
+                        <div class="filter-group">
+
+                            <label for="review-rating">
+                                Sua avaliação
+                            </label>
+
+                            <select id="review-rating" required>
+
+                                <option value="">
+                                    Escolha uma nota
+                                </option>
+
+                                <option value="5">
+                                    5 estrelas
+                                </option>
+
+                                <option value="4">
+                                    4 estrelas
+                                </option>
+
+                                <option value="3">
+                                    3 estrelas
+                                </option>
+
+                                <option value="2">
+                                    2 estrelas
+                                </option>
+
+                                <option value="1">
+                                    1 estrela
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="filter-group">
+
+                            <label for="review-text">
+                                Sua opinião
+                            </label>
+
+                            <textarea
+                                id="review-text"
+                                rows="5"
+                                maxlength="1000"
+                                placeholder="Conte o que achou deste veículo..."
+                                required
+                            ></textarea>
+
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            Enviar avaliação
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+
+                <a href="index.html" class="logo">
+                    VELTRIX<span>MOTORS</span>
+                </a>
+
+                <p>
+                    Excelência automotiva em cada detalhe.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="index.html">Início</a>
+                <a href="carros.html">Veículos</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="contato.html">Contato</a>
+
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+
+            <p>
+                © <span data-year></span> Veltrix Motors.
+                Todos os direitos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
