@@ -623,3 +623,5 @@ console.log("Veltrix Motors inicializada.");
 console.log(
     `Total de veículos: ${window.carros?.length || 0}`
 );
+// Versão 3 - Identificação do projeto
+console.log("Veltrix Motors - Projeto carregado com sucesso!");
